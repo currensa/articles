@@ -10,7 +10,7 @@ Privacy-focused chains such as Aleo offer another route: build applications with
 
 ## Connecting Privacy to Existing DeFi
 
-Imagine you want to stake ETH through Lido without linking the staking transaction to your wallet. On Ethereum, the transaction itself is public: observers can see the assets, amounts, and contracts involved. Hiding the connection to your wallet therefore takes more than sending funds from a fresh address.
+Imagine you want to make Defis through Uniswap, AAVE, or Kuru without linking the transaction to your wallet. On normal chains, the transaction itself is public: observers can see the assets, amounts, and contracts involved. Hiding the connection to your wallet therefore takes more than sending funds from a fresh address.
 
 The [previous article](./on-chain-privacy.md) describes how a privacy pool can use zero-knowledge proofs to break the direct link between deposits and withdrawals. We can extend that idea to DeFi in two steps:
 
